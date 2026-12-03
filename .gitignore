@@ -1,2 +1,17 @@
 node_modules
 .DS_Store
+
+**/bin/
+**/obj/
+**/.venv/
+**/dist/
+**/__pycache__/
+*.pyc
+**/.pytest_cache/
+**/.ruff_cache/
+**/.phpunit.result.cache
+samples/aspire-polyglot/php-legacy/vendor/
+samples/aspire-polyglot/compose/secrets/
+samples/aspire-polyglot/compose/.env
+samples/aspire-polyglot/publish-output/
+samples/aspire-polyglot/go-api/aspire-polyglot-go

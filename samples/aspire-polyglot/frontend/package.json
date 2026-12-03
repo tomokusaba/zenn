@@ -1,0 +1,36 @@
+{
+  "name": "aspire-polyglot-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "TypeScript entry point for the Aspire polyglot verification app",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "npm run build && node --require ./dist/telemetry.js ./dist/index.js",
+    "start": "node --require ./dist/telemetry.js ./dist/index.js",
+    "test": "node --test --import tsx ./test/*.test.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "@opentelemetry/api": "1.10.0",
+    "@opentelemetry/api-logs": "0.223.2",
+    "@opentelemetry/auto-instrumentations-node": "0.83.1",
+    "@opentelemetry/exporter-logs-otlp-grpc": "0.302.0",
+    "@opentelemetry/exporter-metrics-otlp-grpc": "0.302.0",
+    "@opentelemetry/exporter-trace-otlp-grpc": "0.302.0",
+    "@opentelemetry/sdk-logs": "3.1.2",
+    "@opentelemetry/sdk-metrics": "3.1.2",
+    "@opentelemetry/sdk-node": "0.302.0",
+    "express": "5.3.0",
+    "pino": "10.4.0"
+  },
+  "devDependencies": {
+    "@types/express": "5.0.6",
+    "@types/node": "25.3.3",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2"
+  }
+}
