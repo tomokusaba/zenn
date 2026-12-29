@@ -1,0 +1,14 @@
+{
+  "languages": [
+    "csharp",
+    "csharp-aot"
+  ],
+  "threads": 20,
+  "durationSeconds": 30,
+  "startedUtc": "2026-12-29T11:29:21.9698005Z",
+  "host": "127.0.0.1",
+  "jmeterImage": "docker.io/alpine/jmeter@sha256:e1ce583df9db0758e3d9fded8ef8f8e74b0b324d0f45947fc39ebec0fb945686",
+  "warmupSeconds": 10,
+  "repetitions": 3,
+  "rampSeconds": 5
+}

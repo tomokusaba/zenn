@@ -1,0 +1,10 @@
+dotnet: 10.0.1 runtime / 10.0.101 SDK build image
+csharp-aot: .NET 10.0.101 Native AOT compiler / 10.0.1 runtime-deps
+php: 8.4.7
+python: 3.13.3
+go: 1.24.3
+java: Temurin 21.0.7+6
+jmeter: 5.5
+aspire: 17.0.0
+podman: 6.0.2
+postgres: 17.6-bookworm

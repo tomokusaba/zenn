@@ -1,0 +1,10 @@
+dotnet: 11.0.1 runtime / 11.0.101 SDK
+csharp-aot: .NET 11.0.101 Native AOT compiler / 11.0.1 runtime-deps
+php: 8.6.1
+python: 3.15.3
+go: 1.27.5
+java: Temurin 27.0.1.1+4
+jmeter: 5.6.3 (third-party alpine/jmeter image)
+aspire: 17.0.0
+podman: 6.0.2
+postgres: 19.0-bookworm

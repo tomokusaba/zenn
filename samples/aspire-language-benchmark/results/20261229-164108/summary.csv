@@ -1,0 +1,7 @@
+test,samples,errors,errorPercent,throughputPerSecond,latencyMeanMs,latencyP95Ms,latencyMaxMs
+csharp-aot-db-read-measured-1,322196,0,0.0,10762.4678,1.471,4,97
+csharp-aot-db-read-measured-2,312018,0,0.0,10424.9248,1.504,4,105
+csharp-aot-db-read-measured-3,300224,0,0.0,10027.5217,1.537,4,158
+csharp-aot-root-measured-1,762770,0,0.0,25479.1729,0.527,2,121
+csharp-aot-root-measured-2,672556,0,0.0,22459.7095,0.593,2,96
+csharp-aot-root-measured-3,593336,0,0.0,19818.8256,0.641,2,81

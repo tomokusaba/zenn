@@ -1,0 +1,5 @@
+language,path,repetitions,throughputMeanPerSecond,latencyMeanMs,latencyP95MeanMs,latencyMaxMs,errors,errorPercent
+csharp,/,3,29669.6407,0.47,2.0,66,0,0.0
+csharp,/db-read,3,18809.174,0.818,2.0,86,0,0.0
+csharp-aot,/,3,26971.1984,0.498,2.0,87,0,0.0
+csharp-aot,/db-read,3,16907.7974,0.907,2.0,95,0,0.0
