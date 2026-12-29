@@ -1,0 +1,13 @@
+test,samples,errors,errorPercent,throughputPerSecond,latencyMeanMs,latencyP95Ms,latencyMaxMs
+csharp-aot-db-read-measured-1,501608,0,0.0,16758.252,0.913,2,95
+csharp-aot-db-read-measured-2,492233,0,0.0,16438.4518,0.929,2,65
+csharp-aot-db-read-measured-3,524714,0,0.0,17526.6885,0.879,2,63
+csharp-aot-root-measured-1,780757,0,0.0,26076.5172,0.511,2,87
+csharp-aot-root-measured-2,821506,0,0.0,27441.1598,0.493,2,84
+csharp-aot-root-measured-3,820179,0,0.0,27395.9182,0.491,2,87
+csharp-db-read-measured-1,562471,0,0.0,18786.6065,0.821,2,72
+csharp-db-read-measured-2,578552,0,0.0,19326.9417,0.797,2,68
+csharp-db-read-measured-3,548357,0,0.0,18313.9737,0.836,2,86
+csharp-root-measured-1,909512,0,0.0,30378.837,0.459,2,54
+csharp-root-measured-2,907295,0,0.0,30300.7381,0.461,2,46
+csharp-root-measured-3,848039,0,0.0,28329.3469,0.491,2,66

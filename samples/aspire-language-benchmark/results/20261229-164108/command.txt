@@ -1,0 +1,1 @@
+Command: pwsh -File scripts/run-benchmark.ps1 -HostName '127.0.0.1' -Threads 20 -RampSeconds 5 -DurationSeconds 30 -WarmupSeconds 10 -Repetitions 3 -Languages csharp-aot

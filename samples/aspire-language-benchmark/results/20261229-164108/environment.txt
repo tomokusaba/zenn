@@ -1,0 +1,3 @@
+OS Name:                       Microsoft Windows 11 Pro Insider Preview
+OS Version:                    10.0.26340 N/A Build 26340
+Total Physical Memory:         64,894 MB

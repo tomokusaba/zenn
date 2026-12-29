@@ -1,0 +1,62 @@
+[
+  {
+    "test": "csharp-aot-db-read-measured-1",
+    "samples": 322196,
+    "errors": 0,
+    "errorPercent": 0.0,
+    "throughputPerSecond": 10762.4678,
+    "latencyMeanMs": 1.471,
+    "latencyP95Ms": 4,
+    "latencyMaxMs": 97
+  },
+  {
+    "test": "csharp-aot-db-read-measured-2",
+    "samples": 312018,
+    "errors": 0,
+    "errorPercent": 0.0,
+    "throughputPerSecond": 10424.9248,
+    "latencyMeanMs": 1.504,
+    "latencyP95Ms": 4,
+    "latencyMaxMs": 105
+  },
+  {
+    "test": "csharp-aot-db-read-measured-3",
+    "samples": 300224,
+    "errors": 0,
+    "errorPercent": 0.0,
+    "throughputPerSecond": 10027.5217,
+    "latencyMeanMs": 1.537,
+    "latencyP95Ms": 4,
+    "latencyMaxMs": 158
+  },
+  {
+    "test": "csharp-aot-root-measured-1",
+    "samples": 762770,
+    "errors": 0,
+    "errorPercent": 0.0,
+    "throughputPerSecond": 25479.1729,
+    "latencyMeanMs": 0.527,
+    "latencyP95Ms": 2,
+    "latencyMaxMs": 121
+  },
+  {
+    "test": "csharp-aot-root-measured-2",
+    "samples": 672556,
+    "errors": 0,
+    "errorPercent": 0.0,
+    "throughputPerSecond": 22459.7095,
+    "latencyMeanMs": 0.593,
+    "latencyP95Ms": 2,
+    "latencyMaxMs": 96
+  },
+  {
+    "test": "csharp-aot-root-measured-3",
+    "samples": 593336,
+    "errors": 0,
+    "errorPercent": 0.0,
+    "throughputPerSecond": 19818.8256,
+    "latencyMeanMs": 0.641,
+    "latencyP95Ms": 2,
+    "latencyMaxMs": 81
+  }
+]

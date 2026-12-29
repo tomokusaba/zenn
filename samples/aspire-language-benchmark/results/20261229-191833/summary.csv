@@ -1,0 +1,7 @@
+test,samples,errors,errorPercent,throughputPerSecond,latencyMeanMs,latencyP95Ms,latencyMaxMs
+java-db-read-measured-1,351988,0,0.0,11756.8389,1.109,3,817
+java-db-read-measured-2,394174,0,0.0,13128.6304,1.008,3,769
+java-db-read-measured-3,366078,0,0.0,12227.4625,1.072,3,725
+java-root-measured-1,444151,0,0.0,14840.6509,0.765,2,653
+java-root-measured-2,500502,0,0.0,16718.5089,0.707,2,722
+java-root-measured-3,481070,0,0.0,16087.6835,0.715,2,541

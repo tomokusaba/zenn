@@ -1,0 +1,3 @@
+language,path,repetitions,throughputMeanPerSecond,latencyMeanMs,latencyP95MeanMs,latencyMaxMs,errors,errorPercent
+java,/,3,15882.2811,0.729,2.0,722,0,0.0
+java,/db-read,3,12370.9773,1.063,3.0,817,0,0.0

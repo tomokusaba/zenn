@@ -1,0 +1,24 @@
+[
+  {
+    "language": "csharp-aot",
+    "path": "/",
+    "repetitions": 3,
+    "throughputMeanPerSecond": 22585.9027,
+    "latencyMeanMs": 0.587,
+    "latencyP95MeanMs": 2.0,
+    "latencyMaxMs": 121,
+    "errors": 0,
+    "errorPercent": 0.0
+  },
+  {
+    "language": "csharp-aot",
+    "path": "/db-read",
+    "repetitions": 3,
+    "throughputMeanPerSecond": 10404.9714,
+    "latencyMeanMs": 1.504,
+    "latencyP95MeanMs": 4.0,
+    "latencyMaxMs": 158,
+    "errors": 0,
+    "errorPercent": 0.0
+  }
+]
