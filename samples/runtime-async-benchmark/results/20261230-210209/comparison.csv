@@ -1,0 +1,7 @@
+path,offThroughput,onThroughput,throughputDiffPercent,offLatencyMeanMs,onLatencyMeanMs,latencyMeanDiffPercent,offLatencyP95Ms,onLatencyP95Ms
+/,21711.95,20069.54,-7.56,0.611,0.641,4.91,2.0,2.0
+/file-read,22294.37,22087.28,-0.93,0.56,0.563,0.54,2.0,2.0
+/async-fastpath,25616.83,25848.51,0.9,0.474,0.467,-1.48,1.667,1.333
+/async-suspend,24936.8,23880.81,-4.23,0.485,0.513,5.77,1.667,2.0
+/db-read,15265.26,15423.45,1.04,1.001,0.975,-2.6,2.667,2.333
+/db-multi,8051.55,7844.22,-2.58,2.128,2.191,2.96,5.0,5.333

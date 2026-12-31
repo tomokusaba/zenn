@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RuntimeAsyncMode Condition="'$(RuntimeAsyncMode)' == ''">off</RuntimeAsyncMode>
+    <UseRuntimeAsync Condition="'$(RuntimeAsyncMode)' == 'off'">false</UseRuntimeAsync>
+    <Features Condition="'$(RuntimeAsyncMode)' == 'on'">$(Features);runtime-async=on</Features>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Npgsql" Version="10.0.0" />
+  </ItemGroup>
+</Project>

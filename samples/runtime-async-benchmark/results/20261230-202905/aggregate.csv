@@ -1,0 +1,13 @@
+target,path,repetitions,samples,throughputMeanPerSecond,latencyMeanMs,latencyP50MeanMs,latencyP95MeanMs,latencyP99MeanMs,latencyMaxMs,errors,errorPercent
+runtime-async-off,/,1,25494,13148.01,0.194,0.0,1.0,1.0,24,0,0.0
+runtime-async-off,/async-fastpath,1,21041,10902.07,0.23,0.0,1.0,1.0,35,0,0.0
+runtime-async-off,/async-suspend,1,19902,10290.59,0.244,0.0,1.0,1.0,26,0,0.0
+runtime-async-off,/db-multi,1,6617,3424.95,0.879,1.0,2.0,2.0,27,0,0.0
+runtime-async-off,/db-read,1,12679,6555.84,0.434,0.0,1.0,2.0,23,0,0.0
+runtime-async-off,/file-read,1,18147,9378.29,0.285,0.0,1.0,1.0,22,0,0.0
+runtime-async-on,/,1,21578,11157.19,0.23,0.0,1.0,1.0,23,0,0.0
+runtime-async-on,/async-fastpath,1,15811,8162.62,0.319,0.0,1.0,2.0,35,0,0.0
+runtime-async-on,/async-suspend,1,23537,12220.66,0.215,0.0,1.0,1.0,29,0,0.0
+runtime-async-on,/db-multi,1,5959,3087.56,0.974,1.0,2.0,3.0,27,0,0.0
+runtime-async-on,/db-read,1,10176,5261.63,0.539,0.0,1.0,2.0,26,0,0.0
+runtime-async-on,/file-read,1,20045,10364.53,0.26,0.0,1.0,1.0,27,0,0.0

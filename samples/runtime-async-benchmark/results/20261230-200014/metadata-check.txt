@@ -1,0 +1,16 @@
+[OFF] StateMachine types (*d__*): 7
+  Method FileRead: ImplFlags=0x0000 (AsyncBit=False)
+  Method AsyncFastPath: ImplFlags=0x0000 (AsyncBit=False)
+  Method AsyncSuspend: ImplFlags=0x0000 (AsyncBit=False)
+  Method DatabaseRead: ImplFlags=0x0000 (AsyncBit=False)
+  Method DatabaseMultiRead: ImplFlags=0x0000 (AsyncBit=False)
+  Method ComputeFastAsync: ImplFlags=0x0000 (AsyncBit=False)
+  Method ChainStepAsync: ImplFlags=0x0000 (AsyncBit=False)
+[ON] StateMachine types (*d__*): 0
+  Method FileRead: ImplFlags=0x2000 (AsyncBit=True)
+  Method AsyncFastPath: ImplFlags=0x2000 (AsyncBit=True)
+  Method AsyncSuspend: ImplFlags=0x2000 (AsyncBit=True)
+  Method DatabaseRead: ImplFlags=0x2000 (AsyncBit=True)
+  Method DatabaseMultiRead: ImplFlags=0x2000 (AsyncBit=True)
+  Method ComputeFastAsync: ImplFlags=0x2000 (AsyncBit=True)
+  Method ChainStepAsync: ImplFlags=0x2000 (AsyncBit=True)

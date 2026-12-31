@@ -1,0 +1,68 @@
+[
+  {
+    "path": "/",
+    "offThroughput": 27431.85,
+    "onThroughput": 27382.25,
+    "throughputDiffPercent": -0.18,
+    "offLatencyMeanMs": 0.479,
+    "onLatencyMeanMs": 0.483,
+    "latencyMeanDiffPercent": 0.84,
+    "offLatencyP95Ms": 2.0,
+    "onLatencyP95Ms": 2.0
+  },
+  {
+    "path": "/file-read",
+    "offThroughput": 23617.25,
+    "onThroughput": 23945.25,
+    "throughputDiffPercent": 1.39,
+    "offLatencyMeanMs": 0.527,
+    "onLatencyMeanMs": 0.527,
+    "latencyMeanDiffPercent": 0.0,
+    "offLatencyP95Ms": 1.667,
+    "onLatencyP95Ms": 1.333
+  },
+  {
+    "path": "/async-fastpath",
+    "offThroughput": 26559.23,
+    "onThroughput": 26283.91,
+    "throughputDiffPercent": -1.04,
+    "offLatencyMeanMs": 0.447,
+    "onLatencyMeanMs": 0.462,
+    "latencyMeanDiffPercent": 3.36,
+    "offLatencyP95Ms": 1.333,
+    "onLatencyP95Ms": 1.333
+  },
+  {
+    "path": "/async-suspend",
+    "offThroughput": 25154.95,
+    "onThroughput": 25135.12,
+    "throughputDiffPercent": -0.08,
+    "offLatencyMeanMs": 0.48,
+    "onLatencyMeanMs": 0.476,
+    "latencyMeanDiffPercent": -0.83,
+    "offLatencyP95Ms": 1.333,
+    "onLatencyP95Ms": 1.667
+  },
+  {
+    "path": "/db-read",
+    "offThroughput": 16359.48,
+    "onThroughput": 16492.08,
+    "throughputDiffPercent": 0.81,
+    "offLatencyMeanMs": 0.922,
+    "onLatencyMeanMs": 0.906,
+    "latencyMeanDiffPercent": -1.74,
+    "offLatencyP95Ms": 2.0,
+    "onLatencyP95Ms": 2.0
+  },
+  {
+    "path": "/db-multi",
+    "offThroughput": 8139.07,
+    "onThroughput": 8078.03,
+    "throughputDiffPercent": -0.75,
+    "offLatencyMeanMs": 2.085,
+    "onLatencyMeanMs": 2.101,
+    "latencyMeanDiffPercent": 0.77,
+    "offLatencyP95Ms": 5.0,
+    "onLatencyP95Ms": 5.0
+  }
+]

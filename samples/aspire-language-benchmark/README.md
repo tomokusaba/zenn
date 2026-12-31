@@ -135,6 +135,43 @@ The generated-code findings above were inspected during the experiment, but
 their raw `Features`, MethodImpl, symbol, and state-machine inspection outputs
 are not retained as separate files in the checked result directories.
 
+## Controlled four-endpoint Runtime Async rerun
+
+To keep OFF and ON distinct without switching a build argument between runs,
+the comparison fixture provides four fixed Dockerfiles:
+
+```text
+comparison/csharp-off.Dockerfile
+comparison/csharp-on.Dockerfile
+comparison/csharp-aot-off.Dockerfile
+comparison/csharp-aot-on.Dockerfile
+```
+
+Run all four endpoints on the same Aspire network:
+
+```powershell
+pwsh -File .\samples\aspire-language-benchmark\scripts\run-runtime-async-comparison.ps1
+```
+
+The four containers start together. Each route is tested one at a time with the
+same JMeter image, 20 threads, 5-second ramp, 10-second warm-up, and three
+30-second measured runs. The script uses the existing Aspire PostgreSQL,
+network, OpenTelemetry environment, and Npgsql package state.
+
+The controlled run `runtime-async-comparison-20261230-225252` measured:
+
+| Endpoint | Route | req/s | ON minus OFF |
+|---|---|---:|---:|
+| C# JIT OFF / ON | `/` | 25,185.3276 / 26,739.5117 | +6.17% |
+| C# JIT OFF / ON | `/db-read` | 17,232.9709 / 17,342.2973 | +0.63% |
+| C# Native AOT OFF / ON | `/` | 26,514.9662 / 26,385.6962 | -0.49% |
+| C# Native AOT OFF / ON | `/db-read` | 16,480.0919 / 16,908.1430 | +2.60% |
+
+This fixture intentionally stays close to the earlier Aspire/Qiita measurement.
+It does not recompile Npgsql from source; the separate
+`samples/runtime-async-benchmark` fixture addresses the library-internal
+Runtime Async boundary.
+
 The official description of this preview feature is
 [Runtime async](https://learn.microsoft.com/dotnet/csharp/asynchronous-programming/runtime-async?WT.mc_id=DT-MVP-5004827).
 Microsoft's [.NET 11 announcement](https://devblogs.microsoft.com/dotnet/announcing-dotnet-11/?WT.mc_id=DT-MVP-5004827)

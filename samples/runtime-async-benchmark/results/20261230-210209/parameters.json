@@ -1,0 +1,9 @@
+{
+  "threads": 20,
+  "durationSeconds": 15,
+  "rampSeconds": 3,
+  "jmeterImage": "docker.io/alpine/jmeter@sha256:e1ce583df9db0758e3d9fded8ef8f8e74b0b324d0f45947fc39ebec0fb945686",
+  "startedUtc": "2026-12-30T12:02:11.0738690Z",
+  "warmupSeconds": 5,
+  "repetitions": 3
+}
