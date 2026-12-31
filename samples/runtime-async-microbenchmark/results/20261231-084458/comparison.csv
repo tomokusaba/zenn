@@ -1,0 +1,9 @@
+case,legacyTimeMeanNs,runtimeAsyncTimeMeanNs,timeRatio,throughputRatio,legacyBytesPerOperation,runtimeAsyncBytesPerOperation,allocationReductionPercent
+async-chain,615.6737,333.4952,1.85,1.84,324.7853,168.002,48.27
+async-no-suspension,9.413,0.4761,19.77,19.65,72.0,0.0,100.0
+completed-task,5.3116,0.3843,13.82,13.67,72.0,0.0,100.0
+completed-value-task,1.0067,0.3649,2.76,2.76,0.0,0.0,0.0
+synchronous-baseline,0.3754,0.3685,1.02,1.02,0.0,0.0,0.0
+task-completion-source,611.6369,575.7489,1.06,1.06,160.0009,160.0011,-0.0
+task-yield,302.3204,280.3964,1.08,1.04,0.0015,0.0012,20.0
+thread-pool,371.233,346.1482,1.07,1.03,232.0019,232.0011,0.0

@@ -1,0 +1,82 @@
+[
+  {
+    "case": "async-chain",
+    "legacyTimeMeanNs": 615.6737,
+    "runtimeAsyncTimeMeanNs": 333.4952,
+    "timeRatio": 1.85,
+    "throughputRatio": 1.84,
+    "legacyBytesPerOperation": 324.7853,
+    "runtimeAsyncBytesPerOperation": 168.002,
+    "allocationReductionPercent": 48.27
+  },
+  {
+    "case": "async-no-suspension",
+    "legacyTimeMeanNs": 9.413,
+    "runtimeAsyncTimeMeanNs": 0.4761,
+    "timeRatio": 19.77,
+    "throughputRatio": 19.65,
+    "legacyBytesPerOperation": 72.0,
+    "runtimeAsyncBytesPerOperation": 0.0,
+    "allocationReductionPercent": 100.0
+  },
+  {
+    "case": "completed-task",
+    "legacyTimeMeanNs": 5.3116,
+    "runtimeAsyncTimeMeanNs": 0.3843,
+    "timeRatio": 13.82,
+    "throughputRatio": 13.67,
+    "legacyBytesPerOperation": 72.0,
+    "runtimeAsyncBytesPerOperation": 0.0,
+    "allocationReductionPercent": 100.0
+  },
+  {
+    "case": "completed-value-task",
+    "legacyTimeMeanNs": 1.0067,
+    "runtimeAsyncTimeMeanNs": 0.3649,
+    "timeRatio": 2.76,
+    "throughputRatio": 2.76,
+    "legacyBytesPerOperation": 0.0,
+    "runtimeAsyncBytesPerOperation": 0.0,
+    "allocationReductionPercent": 0.0
+  },
+  {
+    "case": "synchronous-baseline",
+    "legacyTimeMeanNs": 0.3754,
+    "runtimeAsyncTimeMeanNs": 0.3685,
+    "timeRatio": 1.02,
+    "throughputRatio": 1.02,
+    "legacyBytesPerOperation": 0.0,
+    "runtimeAsyncBytesPerOperation": 0.0,
+    "allocationReductionPercent": 0.0
+  },
+  {
+    "case": "task-completion-source",
+    "legacyTimeMeanNs": 611.6369,
+    "runtimeAsyncTimeMeanNs": 575.7489,
+    "timeRatio": 1.06,
+    "throughputRatio": 1.06,
+    "legacyBytesPerOperation": 160.0009,
+    "runtimeAsyncBytesPerOperation": 160.0011,
+    "allocationReductionPercent": -0.0
+  },
+  {
+    "case": "task-yield",
+    "legacyTimeMeanNs": 302.3204,
+    "runtimeAsyncTimeMeanNs": 280.3964,
+    "timeRatio": 1.08,
+    "throughputRatio": 1.04,
+    "legacyBytesPerOperation": 0.0015,
+    "runtimeAsyncBytesPerOperation": 0.0012,
+    "allocationReductionPercent": 20.0
+  },
+  {
+    "case": "thread-pool",
+    "legacyTimeMeanNs": 371.233,
+    "runtimeAsyncTimeMeanNs": 346.1482,
+    "timeRatio": 1.07,
+    "throughputRatio": 1.03,
+    "legacyBytesPerOperation": 232.0019,
+    "runtimeAsyncBytesPerOperation": 232.0011,
+    "allocationReductionPercent": 0.0
+  }
+]

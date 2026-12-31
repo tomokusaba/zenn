@@ -1,0 +1,13 @@
+test,samples,errors,errorPercent,throughputPerSecond,latencyMeanMs,latencyP50Ms,latencyP95Ms,latencyP99Ms,latencyMaxMs
+runtime-async-off-async-fastpath-measured-1,21041,0,0.0,10902.0725,0.23,0,1,1,35
+runtime-async-off-async-suspend-measured-1,19902,0,0.0,10290.5895,0.244,0,1,1,26
+runtime-async-off-db-multi-measured-1,6617,0,0.0,3424.9482,0.879,1,2,2,27
+runtime-async-off-db-read-measured-1,12679,0,0.0,6555.8428,0.434,0,1,2,23
+runtime-async-off-file-read-measured-1,18147,0,0.0,9378.2946,0.285,0,1,1,22
+runtime-async-off-root-measured-1,25494,0,0.0,13148.0144,0.194,0,1,1,24
+runtime-async-on-async-fastpath-measured-1,15811,0,0.0,8162.6226,0.319,0,1,2,35
+runtime-async-on-async-suspend-measured-1,23537,0,0.0,12220.6646,0.215,0,1,1,29
+runtime-async-on-db-multi-measured-1,5959,0,0.0,3087.5648,0.974,1,2,3,27
+runtime-async-on-db-read-measured-1,10176,0,0.0,5261.6339,0.539,0,1,2,26
+runtime-async-on-file-read-measured-1,20045,0,0.0,10364.5295,0.26,0,1,1,27
+runtime-async-on-root-measured-1,21578,0,0.0,11157.1872,0.23,0,1,1,23
